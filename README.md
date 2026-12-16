@@ -19,7 +19,7 @@ Selected systems, private product case studies, and open-source work—presented
 
 ### Danger Sense — AI-assisted PR review
 
-Built a PR risk-scoring and review-policy system that combines change signals, automated review findings, and bug history. It helps route changes to an appropriate review path while keeping decisions explainable. I also built a PR-to-issue attribution workflow to evaluate what happened after merge. Across hundreds of PRs and thousands of review comments, a high-70% share of comments led to code changes; roughly 1 in 400 auto-approved, merged PRs was later linked to a reported issue. These are observed workflow outcomes, not a guarantee that a PR is bug-free.
+Built a PR risk-scoring and review-policy system that combines change signals, automated review findings, and bug history. It helps route changes to an appropriate review path while keeping decisions explainable. I also built a PR-to-issue attribution workflow to evaluate what happened after merge. Across more than 4,000 PRs reviewed in a few months, the system found an average of eight bugs per PR. More than 80% of thousands of AI review comments led to code changes; just 1 out of 1,200+ auto-approved PRs was later found to have bugs. These are observed workflow outcomes, not a guarantee that a PR is bug-free.
 
 ### CI Orchestrator — agentic failure repair
 
