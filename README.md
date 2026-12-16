@@ -4,7 +4,7 @@
 
 I build software that helps engineers find problems earlier, understand failures faster, and spend more time shipping useful changes. My work sits at the intersection of software engineering, AI-assisted development, test architecture, and CI reliability. At Redo, I build tools used across 5+ product lines, with human review and clear evidence built into automated workflows.
 
-**[View my portfolio →](https://greyskrene.github.io/)**
+**[View my portfolio →](https://andrewmoss.click/portfolio/)**
 
 Selected systems, private product case studies, and open-source work—presented with the outcomes and engineering principles behind them.
 
@@ -49,6 +49,6 @@ Most of the Redo systems above live in private company repositories. This profil
 
 ## Connect
 
-- [Portfolio](https://greyskrene.github.io/)
+- [Portfolio](https://andrewmoss.click/portfolio/)
 - [LinkedIn](https://www.linkedin.com/in/andrew-moss-cs/)
 - [Email me](mailto:mossandrew489@gmail.com)
